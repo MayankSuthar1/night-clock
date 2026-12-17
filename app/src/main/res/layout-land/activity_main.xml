@@ -29,15 +29,12 @@
             android:layout_height="wrap_content"
             android:text="08:42 PM"
             android:textColor="#00FF00"
+            android:textSize="100sp"
             android:maxLines="1"
             android:ellipsize="none"
             android:textStyle="bold"
             android:textAlignment="center"
-            android:gravity="center"
-            android:autoSizeTextType="uniform"
-            android:autoSizeMinTextSize="100sp"
-            android:autoSizeMaxTextSize="200sp"
-            android:autoSizeStepGranularity="2sp" />
+            android:gravity="center" />
     </LinearLayout>
 
     <LinearLayout

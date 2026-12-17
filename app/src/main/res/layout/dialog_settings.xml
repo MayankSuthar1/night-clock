@@ -60,6 +60,49 @@
 
         </RadioGroup>
 
+        <TextView
+            android:id="@+id/fontSizeLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/font_size_label"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:textSize="16sp"/>
+
+        <RadioGroup
+            android:id="@+id/fontSizeOptions"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatRadioButton
+                android:id="@+id/radioSizeSmall"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/font_size_small"
+                android:textColor="@android:color/black" />
+
+            <androidx.appcompat.widget.AppCompatRadioButton
+                android:id="@+id/radioSizeMedium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/font_size_medium"
+                android:textColor="@android:color/black" />
+
+            <androidx.appcompat.widget.AppCompatRadioButton
+                android:id="@+id/radioSizeLarge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/font_size_large"
+                android:textColor="@android:color/black" />
+
+        </RadioGroup>
+
         <CheckBox
             android:id="@+id/showDateCheckbox"
             android:layout_width="wrap_content"
